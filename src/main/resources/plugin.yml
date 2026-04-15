@@ -1,0 +1,6 @@
+name: PvpArena
+version: '1.0'
+main: com.choespacedout.pvpArena.Core
+api-version: '1.21'
+authors: [ ChloeSpacedOut ]
+description: Plaza pvp bell controls
