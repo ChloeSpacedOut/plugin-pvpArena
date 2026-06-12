@@ -113,7 +113,7 @@ public class Arena {
         if (winner != null) {
             for (UUID combatant : combatants) {
                 Player player = Bukkit.getPlayer(combatant);
-                assert player != null;
+                if (player == null) continue;
                 player.sendRichMessage("<green>" + Objects.requireNonNull(Bukkit.getPlayer(winner)).getName() + " won the fight!");
                 player.playSound(player.getLocation(), Sound.ENTITY_FIREWORK_ROCKET_BLAST, 1.0F, 1.0F);
             }
